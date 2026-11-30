@@ -56,12 +56,11 @@ dialog{max-width:min(54rem,calc(100% - 1.5rem));width:100%;max-height:calc(100dv
 .project-cta {
   display: inline-flex;
   align-items: center;
-  justify-content: space-between;
-  gap: .6rem;
+  justify-content: center;
   max-width: 100%;
   min-height: 2.85rem;
   margin-top: auto;
-  padding: .38rem .45rem .38rem .8rem;
+  padding: .55rem .95rem;
   border: 1px solid #d5b9c3;
   border-radius: .3rem;
   background: #f2e7e9;
@@ -71,29 +70,11 @@ dialog{max-width:min(54rem,calc(100% - 1.5rem));width:100%;max-height:calc(100dv
   line-height: 1.25;
 }
 
-.project-cta-arrow {
-  display: grid;
-  flex-shrink: 0;
-  place-items: center;
-  width: 1.85rem;
-  height: 1.85rem;
-  border-radius: 50%;
-  background: var(--merlot);
-  color: var(--white);
-  font-size: 1rem;
-}
-
 .project a:focus-visible .project-cta,
 .project a:active .project-cta {
   border-color: var(--merlot);
   background: var(--merlot);
   color: var(--white);
-}
-
-.project a:focus-visible .project-cta-arrow,
-.project a:active .project-cta-arrow {
-  background: var(--white);
-  color: var(--merlot);
 }
 
 @media (hover: hover) and (pointer: fine) {
@@ -102,16 +83,10 @@ dialog{max-width:min(54rem,calc(100% - 1.5rem));width:100%;max-height:calc(100dv
     background: var(--merlot);
     color: var(--white);
   }
-
-  .project a:hover .project-cta-arrow {
-    background: var(--white);
-    color: var(--merlot);
-  }
 }
 
 @media (prefers-reduced-motion: no-preference) {
-  .project-cta,
-  .project-cta-arrow {
+  .project-cta {
     transition: background-color 240ms ease-out, border-color 240ms ease-out, color 240ms ease-out;
   }
 }
